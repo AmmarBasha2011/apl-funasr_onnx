@@ -1,3 +1,5 @@
+Last updated: 2026-12-20
+
 # مكتبة funasr_onnx للغة APL
 
 مكتبة funasr_onnx للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `funasr_onnx`.
